@@ -1,0 +1,9 @@
+  Maya  | MAYA@EXAMPLE.COM | 2
+Maya|maya@example.com|1
+Lee|lee@example.com|0
+Sam|sam.example.com|1
+
+Priya|priya@example.com|3|extra
+|ana@example.com|1
+Jo|jo@example.com|2
+Lee|LEE@EXAMPLE.COM|2

@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37906.3 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "Yuki_JC_CSC_Final.ts", "Yuki_JC_CSC_Final.ts.esproj", "{D6EA13F6-7923-5434-DCE0-7E676C75F33B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D6EA13F6-7923-5434-DCE0-7E676C75F33B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6EA13F6-7923-5434-DCE0-7E676C75F33B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6EA13F6-7923-5434-DCE0-7E676C75F33B}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{D6EA13F6-7923-5434-DCE0-7E676C75F33B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6EA13F6-7923-5434-DCE0-7E676C75F33B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D6EA13F6-7923-5434-DCE0-7E676C75F33B}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1CBF7DAB-C8F4-4FDE-9D58-CF3BB657A680}
+	EndGlobalSection
+EndGlobal
