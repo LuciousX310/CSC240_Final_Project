@@ -1,0 +1,9 @@
+My proposed solution to the Registration Intake problem is to create a program using TypeScript.  
+I decided to pick TypeScript for several reasons. The first reason is because I was randomly assigned to investigate its language properties earlier this year, and the second reason is because out of TypeScript, LOLCODE, and GameMaker Language, I believe TypeScript is the easiest of the three languages, and best suited to parse a file input.  
+TypeScript is very similar to JavaScript, with the most glaring difference being that TypeScript is heavily typed. TypeScript is still commonly used by large corporations such as Microsoft.  
+Within TypeScript, I tested to see if it could parse a readfile, as I believe an input of a readfile would be most effective for the Registration Intake problem. I had some difficulties in the beginning setting up a TypeScript environment, due to the needed installation of Node.js and npm, and editing of the Visual Studio environment. With the proper installations, TypeScript is easily able to parse an inputted text document.  
+I would recommend TypeScript, especially for Registration Intake, as it’s able to parse input documents quickly, and for future developments, allows easy integration into a website-based interface. I believe the best program for Registration Intake would allow people to upload their document of registrations, and a web implementation would work best due to its ease of accessibility.  
+The other two proposed languages \- LOLCODE and GameMaker Language \- would not work best, as I believe the latter requires a GameMaker program to read it, and the former will be difficult for future programmers to understand, and cannot read input files (but can read input lines).  
+Therefore, I believe TypeScript is the best language given to perform the necessary tasks for Registration Intake.
+
+Extra Note: I did not use ANY genAI. It is in direct opposition to my moral code.
