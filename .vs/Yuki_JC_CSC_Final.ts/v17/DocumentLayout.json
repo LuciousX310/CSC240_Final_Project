@@ -1,25 +1,25 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\lucio\\CSBS\\Yuki_JC_CSC_Final.ts\\",
+  "WorkspaceRootPath": "C:\\Users\\lucio\\CSBS\\CSC240_Final_Project\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D6EA13F6-7923-5434-DCE0-7E676C75F33B}|Yuki_JC_CSC_Final.ts.esproj|c:\\users\\lucio\\csbs\\yuki_jc_csc_final.ts\\app.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "AbsoluteMoniker": "D:0:0:{D6EA13F6-7923-5434-DCE0-7E676C75F33B}|Yuki_JC_CSC_Final.ts.esproj|c:\\users\\lucio\\csbs\\csc240_final_project\\app.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
       "RelativeMoniker": "D:0:0:{D6EA13F6-7923-5434-DCE0-7E676C75F33B}|Yuki_JC_CSC_Final.ts.esproj|solutionrelative:app.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D6EA13F6-7923-5434-DCE0-7E676C75F33B}|Yuki_JC_CSC_Final.ts.esproj|c:\\users\\lucio\\csbs\\yuki_jc_csc_final.ts\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{D6EA13F6-7923-5434-DCE0-7E676C75F33B}|Yuki_JC_CSC_Final.ts.esproj|c:\\users\\lucio\\csbs\\csc240_final_project\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{D6EA13F6-7923-5434-DCE0-7E676C75F33B}|Yuki_JC_CSC_Final.ts.esproj|solutionrelative:package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D6EA13F6-7923-5434-DCE0-7E676C75F33B}|Yuki_JC_CSC_Final.ts.esproj|c:\\users\\lucio\\csbs\\yuki_jc_csc_final.ts\\tsconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{D6EA13F6-7923-5434-DCE0-7E676C75F33B}|Yuki_JC_CSC_Final.ts.esproj|c:\\users\\lucio\\csbs\\csc240_final_project\\tsconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{D6EA13F6-7923-5434-DCE0-7E676C75F33B}|Yuki_JC_CSC_Final.ts.esproj|solutionrelative:tsconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D6EA13F6-7923-5434-DCE0-7E676C75F33B}|Yuki_JC_CSC_Final.ts.esproj|c:\\users\\lucio\\csbs\\yuki_jc_csc_final.ts\\package-lock.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{D6EA13F6-7923-5434-DCE0-7E676C75F33B}|Yuki_JC_CSC_Final.ts.esproj|c:\\users\\lucio\\csbs\\csc240_final_project\\package-lock.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{D6EA13F6-7923-5434-DCE0-7E676C75F33B}|Yuki_JC_CSC_Final.ts.esproj|solutionrelative:package-lock.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D6EA13F6-7923-5434-DCE0-7E676C75F33B}|Yuki_JC_CSC_Final.ts.esproj|c:\\users\\lucio\\csbs\\yuki_jc_csc_final.ts\\data.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "AbsoluteMoniker": "D:0:0:{D6EA13F6-7923-5434-DCE0-7E676C75F33B}|Yuki_JC_CSC_Final.ts.esproj|c:\\users\\lucio\\csbs\\csc240_final_project\\data.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{D6EA13F6-7923-5434-DCE0-7E676C75F33B}|Yuki_JC_CSC_Final.ts.esproj|solutionrelative:data.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
     }
   ],
@@ -30,7 +30,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -41,12 +41,16 @@
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "app.ts",
-              "DocumentMoniker": "C:\\Users\\lucio\\CSBS\\Yuki_JC_CSC_Final.ts\\app.ts",
+              "DocumentMoniker": "C:\\Users\\lucio\\CSBS\\CSC240_Final_Project\\app.ts",
               "RelativeDocumentMoniker": "app.ts",
-              "ToolTip": "C:\\Users\\lucio\\CSBS\\Yuki_JC_CSC_Final.ts\\app.ts",
+              "ToolTip": "C:\\Users\\lucio\\CSBS\\CSC240_Final_Project\\app.ts",
               "RelativeToolTip": "app.ts",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
@@ -57,9 +61,9 @@
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "data.txt",
-              "DocumentMoniker": "C:\\Users\\lucio\\CSBS\\Yuki_JC_CSC_Final.ts\\data.txt",
+              "DocumentMoniker": "C:\\Users\\lucio\\CSBS\\CSC240_Final_Project\\data.txt",
               "RelativeDocumentMoniker": "data.txt",
-              "ToolTip": "C:\\Users\\lucio\\CSBS\\Yuki_JC_CSC_Final.ts\\data.txt",
+              "ToolTip": "C:\\Users\\lucio\\CSBS\\CSC240_Final_Project\\data.txt",
               "RelativeToolTip": "data.txt",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
@@ -69,9 +73,9 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "tsconfig.json",
-              "DocumentMoniker": "C:\\Users\\lucio\\CSBS\\Yuki_JC_CSC_Final.ts\\tsconfig.json",
+              "DocumentMoniker": "C:\\Users\\lucio\\CSBS\\CSC240_Final_Project\\tsconfig.json",
               "RelativeDocumentMoniker": "tsconfig.json",
-              "ToolTip": "C:\\Users\\lucio\\CSBS\\Yuki_JC_CSC_Final.ts\\tsconfig.json",
+              "ToolTip": "C:\\Users\\lucio\\CSBS\\CSC240_Final_Project\\tsconfig.json",
               "RelativeToolTip": "tsconfig.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
@@ -81,9 +85,9 @@
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "package-lock.json",
-              "DocumentMoniker": "C:\\Users\\lucio\\CSBS\\Yuki_JC_CSC_Final.ts\\package-lock.json",
+              "DocumentMoniker": "C:\\Users\\lucio\\CSBS\\CSC240_Final_Project\\package-lock.json",
               "RelativeDocumentMoniker": "package-lock.json",
-              "ToolTip": "C:\\Users\\lucio\\CSBS\\Yuki_JC_CSC_Final.ts\\package-lock.json",
+              "ToolTip": "C:\\Users\\lucio\\CSBS\\CSC240_Final_Project\\package-lock.json",
               "RelativeToolTip": "package-lock.json",
               "ViewState": "AgIAABkFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
@@ -93,17 +97,13 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "package.json",
-              "DocumentMoniker": "C:\\Users\\lucio\\CSBS\\Yuki_JC_CSC_Final.ts\\package.json",
+              "DocumentMoniker": "C:\\Users\\lucio\\CSBS\\CSC240_Final_Project\\package.json",
               "RelativeDocumentMoniker": "package.json",
-              "ToolTip": "C:\\Users\\lucio\\CSBS\\Yuki_JC_CSC_Final.ts\\package.json",
+              "ToolTip": "C:\\Users\\lucio\\CSBS\\CSC240_Final_Project\\package.json",
               "RelativeToolTip": "package.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2026-12-08T19:53:04.704Z"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
             }
           ]
         }
